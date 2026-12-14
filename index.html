@@ -1,1 +1,415 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="An original data journalism investigation into tennis betting markets across ATP Tour, Challenger and ITF Futures in 2025."><title>Beyond the Odds | Andre Ajed</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body><header class="topbar"><a class="wordmark" href="#top"><span class="tennis-dot"></span> THE BASELINE <span class="thin">/ DATA STORIES</span></a><a class="navlink" href="#references">SOURCES ↗</a></header><main id="top"><div class="hero"><div class="hero-grid"><div><div class="eyebrow">DATA JOURNALISM <span>·</span> 2025 SEASON</div><h1>BEYOND<br><em>THE ODDS.</em></h1><p class="dek">Is lower-level professional tennis harder to predict?</p><div class="byline">BY <strong>ANDRE AJED</strong> <span>—</span> DIDA 345 <span>—</span> 2026</div><a class="read" href="#section-0">READ THE STORY <span>↓</span></a></div><div class="hero-art" aria-hidden="true"><div class="court"><div class="court-inner"><div class="center-line"></div><div class="service-line"></div></div></div><div class="ball"></div><div class="art-label">GAME / SET / DATA</div></div></div></div><div class="stats"><div><span class="stat-num">24,811</span><span class="stat-label">MATCHES ANALYZED</span></div><div><span class="stat-num">3</span><span class="stat-label">PROFESSIONAL LEVELS</span></div><div><span class="stat-num">2025</span><span class="stat-label">SEASON STUDIED</span></div></div><div class="layout"><aside><div class="aside-title">IN THIS STORY</div><a href="#section-0">When the Favorite Doesn’t Win</a><a href="#section-1">Understanding the Three Levels of Tennis</a><a href="#section-2">How Betting Odds Predict Tennis Matches</a><a href="#section-3">2025 Dataset from Valuebettenis and Sportsbook</a><a href="#section-4">What the Underdog Win Rates Reveal</a><a href="#section-5">Are Sportsbooks Actually Less Accurate at Lower Levels?</a><a href="#section-6">Limitations of Tournament Data</a><a href="#section-7">What This Findings Mean for Tennis Betting</a><a href="#section-8">Conclusion</a><div class="aside-note">DATA SOURCE<br><a href="https://www.valuebetennis.com/en/donnees.htm">VALUEBETENNIS ↗</a></div></aside><article><section class="story-section" id="section-0"><div class="section-index">01 / FIELD NOTES</div><h2>When the Favorite Doesn’t Win</h2><p>In a world of professional tennis, no matter what level, there is almost always a favorite. Before both of the players step onto the court, sportsbooks have already assigned odds suggesting which player has the higher chance of winning. Sometimes the difference is minor and the match is supposed to be competitive. But in other cases, one player is heavily favored making the outcome seem almost obvious. However, tennis is a sport where even the players that are heavy favorites can lose. Everyday is a new day.</p><p>A player can easily dominate one tournament and struggle in the very next event they play. We’ve seen this numerous times with players like Carlos Alcaraz and Jannik Sinner. With the quality of level that is out there, it is simply just extremely difficult to be producing the best results day in and day out. Someone that is ranked outside of the ATP world&#x27;s top 200 can defeat an opponent with a much higher ranking. A match can change entirely because of a few swings of a racquet, a shift in momentum, or a player having an unexpectedly good day. These possibilities play a factor in what makes tennis so interesting yet exciting at the same time, but they also raise a captivating question: How accurately can the outcome of a professional tennis match really be predicted correctly?</p><p>The majority of the tennis fans are familiar with the ATP Tour where some of the most established players in the world compete. My personal favorite is Novak Djokovic. However, professional tennis goes far beyond the biggest tournaments such as for example the grand slams. Below the ATP Tour are Challenger tournaments and ITF Futures events where players compete for ranking points, prize money, and opportunities to move up and gain more recognition.</p><p>These lower levels receive a lot less attention than the big league tournaments. Casual fans are not really familiar with most of the players and their matches are not always widely televised or covered by major sports outlets which brings the possibility that predicting matches at these levels could be harder to predict. As someone who has played competitive tennis for almost their whole life, I find this particularly interesting. Tennis is an individual sport that has major physical and mental aspects and even when two players have rankings far apart from each other, the outcome is never for certain. I have seen how quickly a match can change and how difficult it can be to judge a player&#x27;s performance based on previous results alone.</p><p>That experience led me to wonder whether betting odds are equally reliable across the different levels of professional tennis on the tour. Are sportsbooks better at predicting matches involving established ATP players? Or are Challenger and Futures matches more challenging to evaluate? To dive deeper into this question, I analyzed historical professional tennis match data from 2025 using records provided by Valuebetennis. The original dataset contained more than 80,000 match records across men&#x27;s and women&#x27;s tennis. After filtering the data to focus on men&#x27;s singles matches at the ATP Tour, Challenger, and ITF Futures levels, and excluding records without usable betting odds, the analysis included 24,811 matches.</p><p>One of the first findings was something I wasn’t expecting. At the ATP Tour level, underdogs won approximately 32.97% of matches. At the Challenger level, the percentage was slightly higher at 33.44%. However, at the ITF Futures level, underdogs won only 30.98% of the matches included in the analysis. In other words, the lowest level of professional tennis actually had the lowest underdog win rate among the three levels of professional tennis.</p><p>These results challenge the assumption that lower-level tennis automatically produces more surprising outcomes. However, they pose another question as well: Does a lower percentage of upsets really mean matches are easier to predict? The answer is more complicated than simply counting how often the favorite wins. By examining betting odds, legitimate match results and differences between tournament categories, this project explores what the numbers say about predictability in professional tennis and why the relationship between betting markets and real outcomes is not always as direct as it appears.</p></section><section class="story-section" id="section-1"><div class="section-index">02 / FIELD NOTES</div><h2>Understanding the Three Levels of Tennis</h2><p>Professional tennis is much bigger than the tournaments most people see on television. While events like Wimbledon and the US Open attract millions of viewers, there are hundreds of smaller professional tournaments taking place throughout the year. These competitions give players opportunities to earn ranking points, obtain prize money and move up with where they are in their career. For this project, the three levels being examined are the ATP Tour, ATP Challenger Tour, and ITF Men&#x27;s World Tennis Tour which is normally referred to as Futures.</p><p>The ATP Tour represents the highest level of men&#x27;s professional tennis. It includes established players who regularly compete in the biggest tournaments all around the world. Players at this level typically have more experience competing against top-ranked opponents and their matches receive lots of media attention. As a result of this, there is often more publicly available information about their recent performances, injuries, playing styles, as well as their previous matchups. This information can be handy when evaluating how likely a player is to win or not.</p><p>The ATP Challenger Tour sits below the main ATP Tour and serves as an important step for players trying to reach the highest level. Challenger tournaments feature a variety of younger players developing their careers, experienced professionals working to improve their rankings, and players returning from injuries or a phase of bad results. The competition is still very strong, but the players and tournaments generally receive less attention than those playing ATP tournaments.</p><p>The ITF Men&#x27;s World Tennis Tour is another level below Challenger tennis. These tournaments are particularly important for players who are beginning their professional careers and trying to earn enough ranking points to move up. A handful amount of Division I college players that are higher in the college rankings are playing these tournaments in the off season to pick up some points. Many players at this level compete with fewer financial resources and travel between smaller tournaments throughout the season. In contrast with the ATP Tour, information about individual players can be more limited especially for those who have only recently started playing these professional tournaments.</p><p>These differences are essential when we look at sports betting predictions. Sportsbooks use available information to estimate the probability of each player winning a match. In the ATP Tour, there is usually a bigger history of publicly documented performances to work with. At the Challenger and Futures level, the amount and consistency of available information might not be as promising. However, having less information does not automatically mean that a match will result in an upset. A lower-ranked player can still be a clear favorite against an even less experienced opponent and a match between two well known ATP players can still be very competitive. This distinction is crucial to the project. By comparing actual match results and betting odds across the three levels of professional tennis, the analysis takes a look at whether the differences between professional tennis circuits are reflected in how often favorites and underdogs win.</p></section><section class="story-section" id="section-2"><div class="section-index">03 / FIELD NOTES</div><h2>How Betting Odds Predict Tennis Matches</h2><p>Before comparing match results across different levels of professional tennis, it is important to understand how sports betting odds work in the first place. Sportsbooks assign odds to players based on their projected chances of winning a match. These odds can be affected by things like player rankings, recent performances, injuries, court surfaces, and their matchups in the past. Although all of these factors can help estimate the likelihood of an outcome, at the end of the day they cannot really guarantee which player will win.</p><p>One usual way of presenting tennis betting odds is through decimal odds. To put this into perspective, imagine that one player has odds of 2.5 while the other player has odds of 3.8. In this scenario, the first player is considered the favorite because the lower odds indicate a greater chance of winning. Vice versa, the other player is the underdog because the higher odds indicate a lower chance of winning. Decimal odds can also be converted into probabilities. The number is obtained by dividing 1 by the decimal odds and multiplying by 100. For instance, odds of 1.50 represent an implied probability of approximately 66.7%, while odds of 2.80 represent approximately 35.7%. These percentages add up to more than 100% because sportsbooks usually include a margin in their odds. However, a major distinction is that being the favorite does not imply that a player is definitely going to win. If a player has a 70% chance of winning, there is still a 30% chance that the opponent wins which is pretty big. Therefore, an underdog victory does not necessarily mean that the sportsbook&#x27;s prediction was wrong. This distinction matters when looking at the results of this project. One way to compare different tournament levels is to calculate how frequently underdogs win. However, a more holistic measure of prediction accuracy has to do with comparing the probabilities implied by betting odds with actual match outcomes.</p><p>For example, if a player is assigned a 30% chance of winning and actually wins approximately 30% of the time across numerous matches, those predictions would be considered reasonably well measured. But if those same players consistently win 45% of the time, it would mean that the odds are underestimating their chances. By analyzing both underdog win rates and implied probabilities, this project can delve into whether betting markets perform differently across the ATP Tour, Challenger Tour, and ITF Futures. Instead of assuming that more upsets instantly mean less accurate predictions, the objective here is to understand how closely betting expectations reflect what actually happens on the court.</p></section><section class="story-section" id="section-3"><div class="section-index">04 / FIELD NOTES</div><h2>2025 Dataset from Valuebettenis and Sportsbook</h2><p>To analyze how predictable professional tennis matches are, I used historical match data from Valuebetennis, a website that provides tennis results and betting odds. Rather than focusing on a few individual tournaments or well-known players, I wanted to use a large enough dataset to identify patterns across different levels of the sport. The original 2025 dataset contained 80,412 match records from both men&#x27;s and women&#x27;s professional tennis. Each record contained information such as the tournament name, date, players, court surface, match winner, and the current available betting odds. Since my research centralizes specifically on men&#x27;s professional tennis, I filtered out women&#x27;s matches and selected the ATP Tour, Challenger Tour, and ITF Futures categories.</p><p>The next stage was cleaning the data for betting. Not every match had closing odds that could be used specifically at the Futures level. Since the purpose of the analysis was to compare betting expectations with actual results, matches without the necessary odds could not be included. Also, I needed to figure out a clear favorite and underdog and determine which player won. After doing some filtering and cleaning, the dataset had 24,811 men&#x27;s singles matches. Out of these matches, 3,800 were ATP Tour matches, 9,047 were Challenger matches and 11,964 were ITF Futures matches. For the ATP Tour category, I grouped main-tour events, Masters tournaments, and Grand Slam matches together to represent the highest level of competition. For each of the matches, I compared the closing betting odds among the two players. The player with the lower odds was indicated as the favorite while the player with the higher odds was indicated as the underdog. If the underdog got the victory, the match was classified as an upset. I then calculated the percentage of underdog victories at each tournament level.</p><p>One important problem with this dataset is that the number of matches I was able to use differs significantly between the three levels. Although the original data included more than 31,000 men&#x27;s ITF Futures match records, fewer than 12,000 were included in the cleaned analysis. This means the Futures results are based only on matches with usable betting information instead of every Futures match played during the year. Regardless of this limitation, the cleaned dataset provides a significant amount of matches to compare. Additionally, it makes it possible to examine whether the patterns observed at the highest level of professional tennis are similar to those found at the Challenger and Futures levels.</p></section><section class="story-section" id="section-4"><div class="section-index">05 / FIELD NOTES</div><h2>What the Underdog Win Rates Reveal</h2><p>After cleaning the 2025 tennis dataset, one of the first things I wanted to really look at was how often underdogs actually won matches at each of the levels of professional tennis. My initial expectation was that lower-level tournaments (specifically Futures) would have more upsets because the players are typically less established and there may be less information that we are able to access from them. However, the results were something I was not expecting. At the ATP Tour level, underdogs won 32.97% of the 3,800 matches that I provided in the analysis.</p><figure><img src="assets/chart-1.png" alt="Datawrapper bar chart comparing underdog win rates across Challenger, ATP Tour, and ITF Futures" loading="lazy"><figcaption>Figure 1 · Underdog win rates, 2025. Source: Valuebetennis.</figcaption></figure><p>At the Challenger level, the percentage was slightly higher at 33.44% across 9,047 matches. Shockingly, ITF Futures had the lowest underdog win rate at 30.98% across 11,964 matches. In the graph I created above from Datawrapper, the percentage of men’s singles matches won by betting underdogs at the ATP Tour, Challenger, and ITF Futures levels in 2025. Source: Valuebetennis What I found shocking about these findings is that the lowest level of professional tennis did not create the highest percentage of upsets. As a matter of fact, Challenger tournaments had the highest underdog win rate even though the difference between Challenger and the ATP Tour was less than half a percentage point. Futures tournaments had an underdog win rate roughly two percentage points lower than the ATP Tour.</p><p>These results challenge the assumption that lower-level tennis is inevitably more unpredictable. However, the differences are relatively small, and they do not necessarily mean that one level is easier for sportsbooks to predict than another. For example, if a tournament consistently features matches where one player is a strong favorite, it might naturally have less upsets than a tournament where the players are more evenly matched. This could happen even if the betting odds are accurate equally at both levels.</p><p>Another important thing to think about here is that these percentages only represent matches with usable betting odds. This is specifically relevant for ITF Futures where many matches were excluded because the necessary odds were not available. Because of this, the Futures matches included in the analysis may not represent the entire level of competition. But even still, the pattern is interesting. Across all three levels, underdogs won roughly three out of every ten matches. This shows that even when sportsbooks identify a favorite, there is still a meaningful possibility of an unexpected result. Instead of proving that one level of tennis is more predictable than another, these findings provide a starting point for examining how betting expectations compare with actual outcomes.</p><p>To better understand prediction accuracy with this kind of data, it is essential to look beyond the number of upsets and dive into the probabilities implied by the odds themselves.</p></section><section class="story-section" id="section-5"><div class="section-index">06 / FIELD NOTES</div><h2>Are Sportsbooks Actually Less Accurate at Lower Levels?</h2><p>Although underdog win rates provide an interesting comparison between professional tennis levels, they do not tell the full story about the accuracy in betting. A sportsbook can appropriately identify a favorite without that player winning every match. To better understand how accurate the odds are, it is important to compare the probabilities suggested by the odds with the actual results. An efficient method to evaluate this is through a measure called the Brier score. This measures the difference between predicted probabilities and actual outcomes with a lower score indicating more accurate predictions. For this analysis, I converted the closing betting odds into implied probabilities and adjusted them to remove the bookmaker&#x27;s margin. The results showed relatively small differences between the three levels. The ATP Tour had a Brier score of approximately 0.2072 while Challenger tournaments had a score of 0.2093. This was very surprising but ITF Futures had the lowest score at 0.2004. If you take a look at the graph I created from Datawrapper, these results are interesting because they raise the idea that lower-level tennis is necessarily harder for sportsbooks to predict.</p><figure><img src="assets/chart-2.png" alt="Datawrapper chart comparing Brier scores for three tennis tournament levels" loading="lazy"><figcaption>Figure 2 · Brier score by tournament level. Lower is better.</figcaption></figure><p>In the matches included in this dataset, Futures actually had the lowest average prediction error with Challenger being the highest. But this does not instantly mean that sportsbooks are better at predicting Futures matches. Many Futures matches did not have usable betting odds which means the analysis only includes a portion of the matches played at that level. There is a chance that the matches with available odds were different from those without them. A different consideration is that the Brier score is influenced by how evenly matched the players are. A tournament with more heavily favored players may produce a different average score than tournament with more competitive matchups.</p><p>Overall, these results suggest that the relationship between tournament level and betting accuracy is more complicated than I initially expected. Both the upset percentages and the Brier scores show that lower-level tennis is not automatically less predictable, but the differences should be interpreted carefully.</p></section><section class="story-section" id="section-6"><div class="section-index">07 / FIELD NOTES</div><h2>Limitations of Tournament Data</h2><p>While the results from this analysis provide an interesting look at professional tennis betting markets, there are some important limitations to look at. The biggest issue is that not every match in the original dataset had usable betting odds. This was especially noticeable at the ITF Futures level where a large chunk of matches had to be left out from the analysis. With the 31,032 original men&#x27;s ITF Futures records, only 11,964 had the necessary betting information to be included. This means that the results represent less than half of the original Futures matches. To compare them with each other, the ATP Tour had a much higher proportion of matches with usable odds.</p><p>This matters because the matches that sportsbooks provide odds for may not be representative of every match played. For example, matches that have more famous players or tournaments with greater betting interest might receive more coverage. If those matches are easier to predict, the Futures Brier score could make lower-level betting markets appear more accurate than they actually are. Another limitation is that the analysis focuses only on men&#x27;s singles matches from 2025. Betting markets, player performance, and tournament conditions can change every year, so these results may not necessarily apply to other seasons.</p><p>Lastly, even though the Brier score provides a useful measure of prediction error, it does not explain why a certain match was hard to predict. Injuries, fatigue, playing surface, and recent form can all influence a match result but these factors were not individually examined in this project. These restrictions do not make the findings have less of a purpose. Instead, they help explain why the results should be viewed as a comparison of the matches with available betting data rather than a definitive ranking of which professional tennis level is easiest to predict.</p></section><section class="story-section" id="section-7"><div class="section-index">08 / FIELD NOTES</div><h2>What This Findings Mean for Tennis Betting</h2><p>When I first started this project, I expected lower-level professional tennis to be harder for sportsbooks to predict. Having played competitive tennis myself, I know how quickly a match can change. A player can dominate one set and struggle in the next and sometimes the smallest differences in confidence or momentum can determine the outcome. This happened to me actually this semester against a guy from Harvard. However, the 2025 data challenged my original assumption. Challenger tournaments had the highest underdog win rate at 33.44%, while ITF Futures had the lowest at 30.98%. The Brier scores followed a similar pattern with Futures producing the lowest average prediction error among the matches analyzed.</p><p>At first, these results might suggest that lower-level tennis is actually easier to predict. But there is another important part of the story: the availability of betting data itself. This visualization shows a major difference in betting coverage between the three professional levels. Approximately 97% of ATP Tour matches had usable betting odds compared with 87.4% of Challenger matches and only 38.6% of ITF Futures matches. This difference changes how the results should be interpreted. At the ATP Tour level, the analysis includes almost every match in the dataset. However, at the Futures level, more than half of the original records were excluded because the necessary odds were unavailable.</p><figure><img src="assets/chart-3.png" alt="Datawrapper chart showing betting odds coverage for ATP Tour, Challenger, and ITF Futures" loading="lazy"><figcaption>Figure 3 · Share of records with usable odds, 2025.</figcaption></figure><p>As a result, the Futures matches included in the analysis may represent a more limited selection of professional tennis. This makes it difficult to conclude that Futures matches are generally easier to predict simply because their Brier score was lower. For me, the most interesting part of this project was realizing that the data did not support the answer I originally expected. Instead of showing that lower-level tennis is clearly more unpredictable, the results revealed how much the availability and quality of data can influence the conclusions we draw.</p><p>Ultimately, the findings suggest that understanding betting accuracy requires more than looking at who wins and loses. It also requires understanding which matches are included in the analysis and which ones are missing.</p></section><section class="story-section" id="section-8"><div class="section-index">09 / FIELD NOTES</div><h2>Conclusion</h2><p>When I began this project, I expected to find that lower-level professional tennis was harder for sportsbooks to predict. With less media attention, fewer recognizable players, and potentially less information available, it seemed reasonable to assume that Challenger and ITF Futures matches would produce more unexpected results than ATP Tour matches. However, the 2025 data told a different story. Challenger tournaments had the highest underdog win rate at 33.44%, followed closely by the ATP Tour at 32.97%. ITF Futures had the lowest rate at 30.98%. The Brier scores also challenged my expectations, with Futures producing the lowest average prediction error among the matches analyzed. As someone who has played competitive tennis, I have always understood that rankings and expectations cannot guarantee what happens on the court. This project gave me a different perspective on that uncertainty.</p><p>Betting odds can provide useful estimates of what might happen, but they cannot eliminate the unpredictable nature of sports. Ultimately, the answer to my original question is not as simple as I expected. The available data does not show that lower-level professional tennis is automatically harder to predict. Instead, it reveals the importance of questioning not only what the numbers tell us, but also what information might be missing from the story.</p></section><section class="references" id="references"><div class="section-index">REFERENCE DESK</div><h2>Works Cited</h2><p>Sources listed in the submitted paper. Verify each source URL and bibliographic detail before publication; some citations in the PDF may be incomplete.</p><ol><li><a href="https://www.valuebetennis.com/en/donnees.htm" target="_blank" rel="noopener noreferrer">Valuebetennis — Historical tennis results and odds</a></li><li><a href="https://www.atptour.com/en/atp-challenger-tour" target="_blank" rel="noopener noreferrer">ATP Tour — Challenger Tour background</a></li><li><a href="https://www.itftennis.com/en/itf-tours/mens-world-tennis-tour/" target="_blank" rel="noopener noreferrer">ITF — Men’s World Tennis Tour</a></li><li><a href="https://www.valuebetennis.com/en/guide/base-de-donnees-tennis.htm" target="_blank" rel="noopener noreferrer">Valuebetennis — Tennis database guide</a></li><li><a href="https://doi.org/10.1016/j.ijforecast.2009.10.004" target="_blank" rel="noopener noreferrer">Easton and Uylangco — Forecasting outcomes in tennis matches</a></li><li><a href="https://doi.org/10.3233/JSA-200463" target="_blank" rel="noopener noreferrer">Wilkens — Sports prediction and betting models</a></li><li><a href="https://doi.org/10.1177/155862351801300302" target="_blank" rel="noopener noreferrer">Candila and Scognamillo — Implied probabilities in tennis betting</a></li><li><a href="https://scikit-learn.org/stable/modules/generated/sklearn.metrics.brier_score_loss.html" target="_blank" rel="noopener noreferrer">Scikit-learn — Brier score loss</a></li></ol></section></article></div></main><footer><span>BEYOND THE ODDS · ANDRE AJED</span><a href="#top">BACK TO TOP ↑</a></footer></body></html>
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="An original data journalism investigation into tennis betting markets across ATP Tour, Challenger and ITF Futures in 2025." name="description"/>
+  <title>
+   Beyond the Odds | Andre Ajed
+  </title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="topbar">
+   <a class="wordmark" href="#top">
+    <span class="tennis-dot">
+    </span>
+    THE BASELINE
+    <span class="thin">
+     / DATA STORIES
+    </span>
+   </a>
+   <a class="navlink" href="#references">
+    SOURCES ↗
+   </a>
+  </header>
+  <main id="top">
+   <div class="hero">
+    <div class="hero-grid">
+     <div>
+      <div class="eyebrow">
+       DATA JOURNALISM
+       <span>
+        ·
+       </span>
+       2025 SEASON
+      </div>
+      <h1>
+       BEYOND
+       <br/>
+       <em>
+        THE ODDS.
+       </em>
+      </h1>
+      <p class="dek">
+       Is lower-level professional tennis harder to predict?
+      </p>
+      <div class="byline">
+       BY
+       <strong>
+        ANDRE AJED
+       </strong>
+       <span>
+        —
+       </span>
+       DIDA 345
+       <span>
+        —
+       </span>
+       2026
+      </div>
+      <a class="read" href="#section-0">
+       READ THE STORY
+       <span>
+        ↓
+       </span>
+      </a>
+     </div>
+     <div aria-hidden="true" class="hero-art">
+      <div class="court">
+       <div class="court-inner">
+        <div class="center-line">
+        </div>
+        <div class="service-line">
+        </div>
+       </div>
+      </div>
+      <div class="ball">
+      </div>
+      <div class="art-label">
+       GAME / SET / DATA
+      </div>
+     </div>
+    </div>
+   </div>
+   <div class="stats">
+    <div>
+     <span class="stat-num">
+      24,811
+     </span>
+     <span class="stat-label">
+      MATCHES ANALYZED
+     </span>
+    </div>
+    <div>
+     <span class="stat-num">
+      3
+     </span>
+     <span class="stat-label">
+      PROFESSIONAL LEVELS
+     </span>
+    </div>
+    <div>
+     <span class="stat-num">
+      2025
+     </span>
+     <span class="stat-label">
+      SEASON STUDIED
+     </span>
+    </div>
+   </div>
+   <div class="layout">
+    <aside>
+     <div class="aside-title">
+      IN THIS STORY
+     </div>
+     <a href="#section-0">
+      When the Favorite Doesn’t Win
+     </a>
+     <a href="#section-1">
+      Understanding the Three Levels of Tennis
+     </a>
+     <a href="#section-2">
+      How Betting Odds Predict Tennis Matches
+     </a>
+     <a href="#section-3">
+      2025 Dataset from Valuebettenis and Sportsbook
+     </a>
+     <a href="#section-4">
+      What the Underdog Win Rates Reveal
+     </a>
+     <a href="#section-5">
+      Are Sportsbooks Actually Less Accurate at Lower Levels?
+     </a>
+     <a href="#section-6">
+      Limitations of Tournament Data
+     </a>
+     <a href="#section-7">
+      What This Findings Mean for Tennis Betting
+     </a>
+     <a href="#section-8">
+      Conclusion
+     </a>
+     <div class="aside-note">
+      DATA SOURCE
+      <br/>
+      <a href="https://www.valuebetennis.com/en/donnees.htm">
+       VALUEBETENNIS ↗
+      </a>
+     </div>
+    </aside>
+    <article>
+     <section class="story-section" id="section-0">
+      <div class="section-index">
+       01 / FIELD NOTES
+      </div>
+      <h2>
+       When the Favorite Doesn’t Win
+      </h2>
+      <p>
+       In a world of professional tennis, no matter what level, there is almost always a favorite. Before both of the players step onto the court, sportsbooks have already assigned odds suggesting which player has the higher chance of winning. Sometimes the difference is minor and the match is supposed to be competitive. But in other cases, one player is heavily favored making the outcome seem almost obvious. However, tennis is a sport where even the players that are heavy favorites can lose. Everyday is a new day.
+      </p>
+      <p>
+       A player can easily dominate one tournament and struggle in the very next event they play. We’ve seen this numerous times with players like Carlos Alcaraz and Jannik Sinner. With the quality of level that is out there, it is simply just extremely difficult to be producing the best results day in and day out. Someone that is ranked outside of the ATP world's top 200 can defeat an opponent with a much higher ranking. A match can change entirely because of a few swings of a racquet, a shift in momentum, or a player having an unexpectedly good day. These possibilities play a factor in what makes tennis so interesting yet exciting at the same time, but they also raise a captivating question: How accurately can the outcome of a professional tennis match really be predicted correctly?
+      </p>
+      <p>
+       The majority of the tennis fans are familiar with the ATP Tour where some of the most established players in the world compete. My personal favorite is Novak Djokovic. However, professional tennis goes far beyond the biggest tournaments such as for example the grand slams. Below the ATP Tour are Challenger tournaments and ITF Futures events where players compete for ranking points, prize money, and opportunities to move up and gain more recognition.
+      </p>
+      <p>
+       These lower levels receive a lot less attention than the big league tournaments. Casual fans are not really familiar with most of the players and their matches are not always widely televised or covered by major sports outlets which brings the possibility that predicting matches at these levels could be harder to predict. As someone who has played competitive tennis for almost their whole life, I find this particularly interesting. Tennis is an individual sport that has major physical and mental aspects and even when two players have rankings far apart from each other, the outcome is never for certain. I have seen how quickly a match can change and how difficult it can be to judge a player's performance based on previous results alone.
+      </p>
+      <p>
+       That experience led me to wonder whether betting odds are equally reliable across the different levels of professional tennis on the tour. Are sportsbooks better at predicting matches involving established ATP players? Or are Challenger and Futures matches more challenging to evaluate? To dive deeper into this question, I analyzed historical professional tennis match data from 2025 using records provided by Valuebetennis. The original dataset contained more than 80,000 match records across men's and women's tennis. After filtering the data to focus on men's singles matches at the ATP Tour, Challenger, and ITF Futures levels, and excluding records without usable betting odds, the analysis included 24,811 matches.
+      </p>
+      <p>
+       One of the first findings was something I wasn’t expecting. At the ATP Tour level, underdogs won approximately 32.97% of matches. At the Challenger level, the percentage was slightly higher at 33.44%. However, at the ITF Futures level, underdogs won only 30.98% of the matches included in the analysis. In other words, the lowest level of professional tennis actually had the lowest underdog win rate among the three levels of professional tennis.
+      </p>
+      <p>
+       These results challenge the assumption that lower-level tennis automatically produces more surprising outcomes. However, they pose another question as well: Does a lower percentage of upsets really mean matches are easier to predict? The answer is more complicated than simply counting how often the favorite wins. By examining betting odds, legitimate match results and differences between tournament categories, this project explores what the numbers say about predictability in professional tennis and why the relationship between betting markets and real outcomes is not always as direct as it appears.
+      </p>
+     </section>
+     <section class="story-section" id="section-1">
+      <div class="section-index">
+       02 / FIELD NOTES
+      </div>
+      <h2>
+       Understanding the Three Levels of Tennis
+      </h2>
+      <p>
+       Professional tennis is much bigger than the tournaments most people see on television. While events like Wimbledon and the US Open attract millions of viewers, there are hundreds of smaller professional tournaments taking place throughout the year. These competitions give players opportunities to earn ranking points, obtain prize money and move up with where they are in their career. For this project, the three levels being examined are the ATP Tour, ATP Challenger Tour, and ITF Men's World Tennis Tour which is normally referred to as Futures.
+      </p>
+      <p>
+       The ATP Tour represents the highest level of men's professional tennis. It includes established players who regularly compete in the biggest tournaments all around the world. Players at this level typically have more experience competing against top-ranked opponents and their matches receive lots of media attention. As a result of this, there is often more publicly available information about their recent performances, injuries, playing styles, as well as their previous matchups. This information can be handy when evaluating how likely a player is to win or not.
+      </p>
+      <p>
+       The ATP Challenger Tour sits below the main ATP Tour and serves as an important step for players trying to reach the highest level. Challenger tournaments feature a variety of younger players developing their careers, experienced professionals working to improve their rankings, and players returning from injuries or a phase of bad results. The competition is still very strong, but the players and tournaments generally receive less attention than those playing ATP tournaments.
+      </p>
+      <p>
+       The ITF Men's World Tennis Tour is another level below Challenger tennis. These tournaments are particularly important for players who are beginning their professional careers and trying to earn enough ranking points to move up. A handful amount of Division I college players that are higher in the college rankings are playing these tournaments in the off season to pick up some points. Many players at this level compete with fewer financial resources and travel between smaller tournaments throughout the season. In contrast with the ATP Tour, information about individual players can be more limited especially for those who have only recently started playing these professional tournaments.
+      </p>
+      <p>
+       These differences are essential when we look at sports betting predictions. Sportsbooks use available information to estimate the probability of each player winning a match. In the ATP Tour, there is usually a bigger history of publicly documented performances to work with. At the Challenger and Futures level, the amount and consistency of available information might not be as promising. However, having less information does not automatically mean that a match will result in an upset. A lower-ranked player can still be a clear favorite against an even less experienced opponent and a match between two well known ATP players can still be very competitive. This distinction is crucial to the project. By comparing actual match results and betting odds across the three levels of professional tennis, the analysis takes a look at whether the differences between professional tennis circuits are reflected in how often favorites and underdogs win.
+      </p>
+     </section>
+     <section class="story-section" id="section-2">
+      <div class="section-index">
+       03 / FIELD NOTES
+      </div>
+      <h2>
+       How Betting Odds Predict Tennis Matches
+      </h2>
+      <p>
+       Before comparing match results across different levels of professional tennis, it is important to understand how sports betting odds work in the first place. Sportsbooks assign odds to players based on their projected chances of winning a match. These odds can be affected by things like player rankings, recent performances, injuries, court surfaces, and their matchups in the past. Although all of these factors can help estimate the likelihood of an outcome, at the end of the day they cannot really guarantee which player will win.
+      </p>
+      <p>
+       One usual way of presenting tennis betting odds is through decimal odds. To put this into perspective, imagine that one player has odds of 2.5 while the other player has odds of 3.8. In this scenario, the first player is considered the favorite because the lower odds indicate a greater chance of winning. Vice versa, the other player is the underdog because the higher odds indicate a lower chance of winning. Decimal odds can also be converted into probabilities. The number is obtained by dividing 1 by the decimal odds and multiplying by 100. For instance, odds of 1.50 represent an implied probability of approximately 66.7%, while odds of 2.80 represent approximately 35.7%. These percentages add up to more than 100% because sportsbooks usually include a margin in their odds. However, a major distinction is that being the favorite does not imply that a player is definitely going to win. If a player has a 70% chance of winning, there is still a 30% chance that the opponent wins which is pretty big. Therefore, an underdog victory does not necessarily mean that the sportsbook's prediction was wrong. This distinction matters when looking at the results of this project. One way to compare different tournament levels is to calculate how frequently underdogs win. However, a more holistic measure of prediction accuracy has to do with comparing the probabilities implied by betting odds with actual match outcomes.
+      </p>
+      <p>
+       For example, if a player is assigned a 30% chance of winning and actually wins approximately 30% of the time across numerous matches, those predictions would be considered reasonably well measured. But if those same players consistently win 45% of the time, it would mean that the odds are underestimating their chances. By analyzing both underdog win rates and implied probabilities, this project can delve into whether betting markets perform differently across the ATP Tour, Challenger Tour, and ITF Futures. Instead of assuming that more upsets instantly mean less accurate predictions, the objective here is to understand how closely betting expectations reflect what actually happens on the court.
+      </p>
+     </section>
+     <section class="story-section" id="section-3">
+      <div class="section-index">
+       04 / FIELD NOTES
+      </div>
+      <h2>
+       2025 Dataset from Valuebettenis and Sportsbook
+      </h2>
+      <p>
+       To analyze how predictable professional tennis matches are, I used historical match data from Valuebetennis, a website that provides tennis results and betting odds. Rather than focusing on a few individual tournaments or well-known players, I wanted to use a large enough dataset to identify patterns across different levels of the sport. The original 2025 dataset contained 80,412 match records from both men's and women's professional tennis. Each record contained information such as the tournament name, date, players, court surface, match winner, and the current available betting odds. Since my research centralizes specifically on men's professional tennis, I filtered out women's matches and selected the ATP Tour, Challenger Tour, and ITF Futures categories.
+      </p>
+      <p>
+       The next stage was cleaning the data for betting. Not every match had closing odds that could be used specifically at the Futures level. Since the purpose of the analysis was to compare betting expectations with actual results, matches without the necessary odds could not be included. Also, I needed to figure out a clear favorite and underdog and determine which player won. After doing some filtering and cleaning, the dataset had 24,811 men's singles matches. Out of these matches, 3,800 were ATP Tour matches, 9,047 were Challenger matches and 11,964 were ITF Futures matches. For the ATP Tour category, I grouped main-tour events, Masters tournaments, and Grand Slam matches together to represent the highest level of competition. For each of the matches, I compared the closing betting odds among the two players. The player with the lower odds was indicated as the favorite while the player with the higher odds was indicated as the underdog. If the underdog got the victory, the match was classified as an upset. I then calculated the percentage of underdog victories at each tournament level.
+      </p>
+      <p>
+       One important problem with this dataset is that the number of matches I was able to use differs significantly between the three levels. Although the original data included more than 31,000 men's ITF Futures match records, fewer than 12,000 were included in the cleaned analysis. This means the Futures results are based only on matches with usable betting information instead of every Futures match played during the year. Regardless of this limitation, the cleaned dataset provides a significant amount of matches to compare. Additionally, it makes it possible to examine whether the patterns observed at the highest level of professional tennis are similar to those found at the Challenger and Futures levels.
+      </p>
+     </section>
+     <section class="story-section" id="section-4">
+      <div class="section-index">
+       05 / FIELD NOTES
+      </div>
+      <h2>
+       What the Underdog Win Rates Reveal
+      </h2>
+      <p>
+       After cleaning the 2025 tennis dataset, one of the first things I wanted to really look at was how often underdogs actually won matches at each of the levels of professional tennis. My initial expectation was that lower-level tournaments (specifically Futures) would have more upsets because the players are typically less established and there may be less information that we are able to access from them. However, the results were something I was not expecting. At the ATP Tour level, underdogs won 32.97% of the 3,800 matches that I provided in the analysis.
+      </p>
+      <figure>
+       <img alt="Datawrapper bar chart comparing underdog win rates across Challenger, ATP Tour, and ITF Futures" loading="lazy" src="assets/chart-1.png"/>
+       <figcaption>
+        Figure 1 · Underdog win rates, 2025. Source: Valuebetennis.
+       </figcaption>
+      </figure>
+      <p>
+       At the Challenger level, the percentage was slightly higher at 33.44% across 9,047 matches. Shockingly, ITF Futures had the lowest underdog win rate at 30.98% across 11,964 matches. In the graph I created above from Datawrapper, the percentage of men’s singles matches won by betting underdogs at the ATP Tour, Challenger, and ITF Futures levels in 2025. Source: Valuebetennis What I found shocking about these findings is that the lowest level of professional tennis did not create the highest percentage of upsets. As a matter of fact, Challenger tournaments had the highest underdog win rate even though the difference between Challenger and the ATP Tour was less than half a percentage point. Futures tournaments had an underdog win rate roughly two percentage points lower than the ATP Tour.
+      </p>
+      <p>
+       These results challenge the assumption that lower-level tennis is inevitably more unpredictable. However, the differences are relatively small, and they do not necessarily mean that one level is easier for sportsbooks to predict than another. For example, if a tournament consistently features matches where one player is a strong favorite, it might naturally have less upsets than a tournament where the players are more evenly matched. This could happen even if the betting odds are accurate equally at both levels.
+      </p>
+      <p>
+       Another important thing to think about here is that these percentages only represent matches with usable betting odds. This is specifically relevant for ITF Futures where many matches were excluded because the necessary odds were not available. Because of this, the Futures matches included in the analysis may not represent the entire level of competition. But even still, the pattern is interesting. Across all three levels, underdogs won roughly three out of every ten matches. This shows that even when sportsbooks identify a favorite, there is still a meaningful possibility of an unexpected result. Instead of proving that one level of tennis is more predictable than another, these findings provide a starting point for examining how betting expectations compare with actual outcomes.
+      </p>
+      <p>
+       To better understand prediction accuracy with this kind of data, it is essential to look beyond the number of upsets and dive into the probabilities implied by the odds themselves.
+      </p>
+     </section>
+     <section class="story-section" id="section-5">
+      <div class="section-index">
+       06 / FIELD NOTES
+      </div>
+      <h2>
+       Are Sportsbooks Actually Less Accurate at Lower Levels?
+      </h2>
+      <p>
+       Although underdog win rates provide an interesting comparison between professional tennis levels, they do not tell the full story about the accuracy in betting. A sportsbook can appropriately identify a favorite without that player winning every match. To better understand how accurate the odds are, it is important to compare the probabilities suggested by the odds with the actual results. An efficient method to evaluate this is through a measure called the Brier score. This measures the difference between predicted probabilities and actual outcomes with a lower score indicating more accurate predictions. For this analysis, I converted the closing betting odds into implied probabilities and adjusted them to remove the bookmaker's margin. The results showed relatively small differences between the three levels. The ATP Tour had a Brier score of approximately 0.2072 while Challenger tournaments had a score of 0.2093. This was very surprising but ITF Futures had the lowest score at 0.2004. If you take a look at the graph I created from Datawrapper, these results are interesting because they raise the idea that lower-level tennis is necessarily harder for sportsbooks to predict.
+      </p>
+      <figure>
+       <img alt="Datawrapper chart comparing Brier scores for three tennis tournament levels" loading="lazy" src="assets/chart-2.png"/>
+       <figcaption>
+        Figure 2 · Brier score by tournament level. Lower is better.
+       </figcaption>
+      </figure>
+      <p>
+       In the matches included in this dataset, Futures actually had the lowest average prediction error with Challenger being the highest. But this does not instantly mean that sportsbooks are better at predicting Futures matches. Many Futures matches did not have usable betting odds which means the analysis only includes a portion of the matches played at that level. There is a chance that the matches with available odds were different from those without them. A different consideration is that the Brier score is influenced by how evenly matched the players are. A tournament with more heavily favored players may produce a different average score than tournament with more competitive matchups.
+      </p>
+      <p>
+       Overall, these results suggest that the relationship between tournament level and betting accuracy is more complicated than I initially expected. Both the upset percentages and the Brier scores show that lower-level tennis is not automatically less predictable, but the differences should be interpreted carefully.
+      </p>
+     </section>
+     <section class="story-section" id="section-6">
+      <div class="section-index">
+       07 / FIELD NOTES
+      </div>
+      <h2>
+       Limitations of Tournament Data
+      </h2>
+      <p>
+       While the results from this analysis provide an interesting look at professional tennis betting markets, there are some important limitations to look at. The biggest issue is that not every match in the original dataset had usable betting odds. This was especially noticeable at the ITF Futures level where a large chunk of matches had to be left out from the analysis. With the 31,032 original men's ITF Futures records, only 11,964 had the necessary betting information to be included. This means that the results represent less than half of the original Futures matches. To compare them with each other, the ATP Tour had a much higher proportion of matches with usable odds.
+      </p>
+      <p>
+       This matters because the matches that sportsbooks provide odds for may not be representative of every match played. For example, matches that have more famous players or tournaments with greater betting interest might receive more coverage. If those matches are easier to predict, the Futures Brier score could make lower-level betting markets appear more accurate than they actually are. Another limitation is that the analysis focuses only on men's singles matches from 2025. Betting markets, player performance, and tournament conditions can change every year, so these results may not necessarily apply to other seasons.
+      </p>
+      <p>
+       Lastly, even though the Brier score provides a useful measure of prediction error, it does not explain why a certain match was hard to predict. Injuries, fatigue, playing surface, and recent form can all influence a match result but these factors were not individually examined in this project. These restrictions do not make the findings have less of a purpose. Instead, they help explain why the results should be viewed as a comparison of the matches with available betting data rather than a definitive ranking of which professional tennis level is easiest to predict.
+      </p>
+     </section>
+     <section class="story-section" id="section-7">
+      <div class="section-index">
+       08 / FIELD NOTES
+      </div>
+      <h2>
+       What This Findings Mean for Tennis Betting
+      </h2>
+      <p>
+       When I first started this project, I expected lower-level professional tennis to be harder for sportsbooks to predict. Having played competitive tennis myself, I know how quickly a match can change. A player can dominate one set and struggle in the next and sometimes the smallest differences in confidence or momentum can determine the outcome. This happened to me actually this semester against a guy from Harvard. However, the 2025 data challenged my original assumption. Challenger tournaments had the highest underdog win rate at 33.44%, while ITF Futures had the lowest at 30.98%. The Brier scores followed a similar pattern with Futures producing the lowest average prediction error among the matches analyzed.
+      </p>
+      <p>
+       At first, these results might suggest that lower-level tennis is actually easier to predict. But there is another important part of the story: the availability of betting data itself. This visualization shows a major difference in betting coverage between the three professional levels. Approximately 97% of ATP Tour matches had usable betting odds compared with 87.4% of Challenger matches and only 38.6% of ITF Futures matches. This difference changes how the results should be interpreted. At the ATP Tour level, the analysis includes almost every match in the dataset. However, at the Futures level, more than half of the original records were excluded because the necessary odds were unavailable.
+      </p>
+      <figure>
+       <img alt="Datawrapper chart showing betting odds coverage for ATP Tour, Challenger, and ITF Futures" loading="lazy" src="assets/chart-3.png"/>
+       <figcaption>
+        Figure 3 · Share of records with usable odds, 2025.
+       </figcaption>
+      </figure>
+      <p>
+       As a result, the Futures matches included in the analysis may represent a more limited selection of professional tennis. This makes it difficult to conclude that Futures matches are generally easier to predict simply because their Brier score was lower. For me, the most interesting part of this project was realizing that the data did not support the answer I originally expected. Instead of showing that lower-level tennis is clearly more unpredictable, the results revealed how much the availability and quality of data can influence the conclusions we draw.
+      </p>
+      <p>
+       Ultimately, the findings suggest that understanding betting accuracy requires more than looking at who wins and loses. It also requires understanding which matches are included in the analysis and which ones are missing.
+      </p>
+     </section>
+     <section class="story-section" id="section-8">
+      <div class="section-index">
+       09 / FIELD NOTES
+      </div>
+      <h2>
+       Conclusion
+      </h2>
+      <p>
+       When I began this project, I expected to find that lower-level professional tennis was harder for sportsbooks to predict. With less media attention, fewer recognizable players, and potentially less information available, it seemed reasonable to assume that Challenger and ITF Futures matches would produce more unexpected results than ATP Tour matches. However, the 2025 data told a different story. Challenger tournaments had the highest underdog win rate at 33.44%, followed closely by the ATP Tour at 32.97%. ITF Futures had the lowest rate at 30.98%. The Brier scores also challenged my expectations, with Futures producing the lowest average prediction error among the matches analyzed. As someone who has played competitive tennis, I have always understood that rankings and expectations cannot guarantee what happens on the court. This project gave me a different perspective on that uncertainty.
+      </p>
+      <p>
+       Betting odds can provide useful estimates of what might happen, but they cannot eliminate the unpredictable nature of sports. Ultimately, the answer to my original question is not as simple as I expected. The available data does not show that lower-level professional tennis is automatically harder to predict. Instead, it reveals the importance of questioning not only what the numbers tell us, but also what information might be missing from the story.
+      </p>
+     </section>
+     <section class="references" id="references">
+      <div class="section-index">
+       REFERENCE DESK
+      </div>
+      <h2>
+       Works Cited
+      </h2>
+      <p>
+       Sources listed in the submitted paper. Verify each source URL and bibliographic detail before publication; some citations in the PDF may be incomplete.
+      </p>
+      <ol>
+       <li>
+        <a href="https://www.valuebetennis.com/en/donnees.htm" rel="noopener noreferrer" target="_blank">
+         Valuebetennis — Historical tennis results and odds
+        </a>
+       </li>
+       <li>
+        <a href="https://www.atptour.com/en/atp-challenger-tour" rel="noopener noreferrer" target="_blank">
+         ATP Tour — Challenger Tour background
+        </a>
+       </li>
+       <li>
+        <a href="https://www.itftennis.com/en/itf-tours/mens-world-tennis-tour/" rel="noopener noreferrer" target="_blank">
+         ITF — Men’s World Tennis Tour
+        </a>
+       </li>
+       <li>
+        <a href="https://www.valuebetennis.com/en/guide/base-de-donnees-tennis.htm" rel="noopener noreferrer" target="_blank">
+         Valuebetennis — Tennis database guide
+        </a>
+       </li>
+       <li>
+        <a href="https://doi.org/10.1016/j.ijforecast.2009.10.004" rel="noopener noreferrer" target="_blank">
+         Easton and Uylangco — Forecasting outcomes in tennis matches
+        </a>
+       </li>
+       <li>
+        <a href="https://doi.org/10.3233/JSA-200463" rel="noopener noreferrer" target="_blank">
+         Wilkens — Sports prediction and betting models
+        </a>
+       </li>
+       <li>
+        <a href="https://doi.org/10.1177/155862351801300302" rel="noopener noreferrer" target="_blank">
+         Candila and Scognamillo — Implied probabilities in tennis betting
+        </a>
+       </li>
+       <li>
+        <a href="https://scikit-learn.org/stable/modules/generated/sklearn.metrics.brier_score_loss.html" rel="noopener noreferrer" target="_blank">
+         Scikit-learn — Brier score loss
+        </a>
+       </li>
+      </ol>
+     </section>
+    </article>
+   </div>
+  </main>
+  <footer>
+   <span>
+    BEYOND THE ODDS · ANDRE AJED
+   </span>
+   <a href="#top">
+    BACK TO TOP ↑
+   </a>
+  </footer>
+ </body>
+</html>
